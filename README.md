@@ -100,7 +100,7 @@ To become an Embedded Systems and Robotics Engineer, contributing to innovative 
 ## 📫 Connect with Me
 
 - 💼 LinkedIn: [MY_LINKEDIN](https://www.linkedin.com/in/habiba-moharm-7b4836307?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- 📧 Email: habibamoharm@gmail.com
+- 📧 Email: habibamoharm49@gmail.com
 
 ---
 
