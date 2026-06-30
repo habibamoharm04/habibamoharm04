@@ -55,7 +55,7 @@ Mechatronics & Robotics Engineering Student | Learning Embedded Systems • PCB 
 
 ## 🎯 Career Goal
 
-To become an Embedded Systems and Robotics Engineer, contributing to innovative hardware, automation, intelligent robotic systems, and electric vehicle technologies.
+To build a career as a Hardware and PCB Design Engineer, developing efficient electronic circuits and PCB layouts while growing my expertise in Embedded Systems and Robotics.
 
 
 
